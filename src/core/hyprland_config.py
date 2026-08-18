@@ -40,9 +40,13 @@ class HyprlandConfigParser:
         """Parse a single Hyprland config file."""
         with open(filepath, 'r') as f:
             content = f.read()
+        self._parse_file_content(content)
 
+    def _parse_file_content(self, content: str):
+        """Parse Hyprland config content from string."""
         # Remove comments
-        lines = content.split('\n')
+
+        lines = content.split('\\n')
         cleaned_lines = []
         for line in lines:
             # Remove inline comments
@@ -50,7 +54,7 @@ class HyprlandConfigParser:
                 line = line[:line.index('#')]
             cleaned_lines.append(line)
 
-        content = '\n'.join(cleaned_lines)
+        content = '\\n'.join(cleaned_lines)
 
         # Parse source directives
         source_matches = re.findall(r'source\s*=\s*(.+)', content)

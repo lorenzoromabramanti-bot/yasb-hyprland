@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Optional
 
 import paramiko
+from src.core.hyprland_config import HyprlandConfigParser
 
 
 class VMHyprlandExtractor:
@@ -171,8 +172,8 @@ class HyprlandToYasbConverter:
     """Convert Hyprland config to YASB config."""
 
     def __init__(self, hyprland_config: dict):
-        self.config = config
         self.hyprland_config = hyprland_config
+
 
     def convert(self) -> dict:
         """Convert Hyprland config to YASB config."""
@@ -277,3 +278,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
