@@ -3,6 +3,7 @@ Widgets configuration for the YASB setup wizard.
 """
 
 from core.utils.system import is_windows_10
+from core.setup.hyprland_widget_config import HYPRLAND_WIDGET
 
 CPU_ICON = "\ue950" if is_windows_10() else "\ueea1"
 
@@ -569,6 +570,7 @@ WIDGETS_CONFIG: dict[str, dict] = {
     **KOMOREBI_WIDGET,
     **GLAZEWM_WIDGET,
     **WINDOWS_DESKTOPS_WIDGET,
+    **HYPRLAND_WIDGET,
     **CPU_WIDGET,
     **MEMORY_WIDGET,
     **QUICK_LAUNCH_WIDGET,

@@ -8,6 +8,7 @@ WINDOW_MANAGER_GROUPS: tuple[tuple[str, str, str], ...] = (
     ("komorebi", "Komorebi", "Workspace switcher with per-workspace app icons and scroll support"),
     ("glazewm", "GlazeWM", "Workspace switcher - click to switch, scroll to cycle workspaces"),
     ("windows_desktops", "Virtual Desktops", "Native Windows desktops - switch, rename, create and delete"),
+    ("hyprland", "Hyprland", "Hyprland-style workspaces with animations, gaps, and rounded corners"),
 )
 OPTIONAL_GROUPS: tuple[tuple[str, str, str], ...] = (
     ("cpu", "CPU", "Real-time CPU usage with histogram and popup graph"),
